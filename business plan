@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integrated Industrial Development Project in Uganda</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Calibri', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 15mm;
+            margin: 10mm auto;
+            box-sizing: border-box;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        h1, h2, h3 {
+            color: #0033a0; /* Ugandan Blue */
+        }
+        h1 {
+            font-size: 24pt;
+            border-bottom: 2px solid #fcd116; /* Ugandan Yellow */
+            padding-bottom: 5px;
+        }
+        h2 {
+            font-size: 18pt;
+            margin-top: 20px;
+        }
+        .highlight {
+            color: #fcd116; /* Ugandan Yellow */
+            font-weight: bold;
+        }
+        .center {
+            text-align: center;
+        }
+        .chart-container {
+            width: 80%;
+            margin: 20px auto;
+        }
+        .page-break {
+            page-break-after: always;
+        }
+        .logo-placeholder {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .footer {
+            position: absolute;
+            bottom: 15mm;
+            width: calc(100% - 30mm);
+            text-align: center;
+            font-size: 9pt;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <!-- Cover Page -->
+    <div class="page">
+        <div class="logo-placeholder">
+            [Insert Ugandan Government Logos Here]
+        </div>
+        <h1 class="center">INTEGRATED INDUSTRIAL DEVELOPMENT PROJECT IN UGANDA</h1>
+        <h2 class="center">A Proposal for Enhancing Agricultural Productivity & Building Industrial Synergy</h2>
+        <br><br>
+        <p class="center"><strong>Submitted to:</strong><br>
+        Ministry of Energy and Mineral Development<br>
+        Ministry of Agriculture<br>
+        Uganda Investment Authority</p>
+        <br><br>
+        <p class="center"><strong>Submitted by:</strong><br>
+        ZHANG CHUN FENG</p>
+        <br><br>
+        <p class="center"><strong>Date:</strong><br>
+        September 19, 2025</p>
+        <div class="footer">
+            Confidential Proposal for the Republic of Uganda
+        </div>
+    </div>
+
+    <!-- Executive Summary -->
+    <div class="page">
+        <h1>EXECUTIVE SUMMARY</h1>
+        <p>This proposal presents an integrated industrial development project for the Republic of Uganda, combining <span class="highlight">compliant river sand mining</span>, <span class="highlight">localized agricultural machinery assembly</span>, and <span class="highlight">supporting agricultural services</span>.</p>
+        
+        <p>Our mission is to significantly enhance agricultural productivity through an innovative industrial synergy model. The project will utilize revenues from the sand mining operation to fund and support the development of agricultural machinery manufacturing, creating a self-sustaining commercial ecosystem.</p>
+        
+        <p>The initial phase focuses on establishing a compliant sand mining operation, whose stable revenues will subsequently support agricultural machinery assembly operations. This approach ensures long-term sustainability while minimizing investment risk.</p>
+        
+        <p>The project is expected to create substantial local employment opportunities, promote technology transfer, and contribute significant tax revenue to the Ugandan government, directly supporting Uganda's Vision 2040 and National Development Plan objectives.</p>
+        
+        <h2>KEY PROJECT METRICS</h2>
+        <div class="chart-container">
+            <canvas id="investmentChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Project Components -->
+    <div class="page">
+        <h1>PROJECT COMPONENTS & SYNERGY</h1>
+        <h2>CORE BUSINESS UNITS</h2>
+        
+        <div class="chart-container">
+            <canvas id="synergyChart"></canvas>
+        </div>
+        
+        <h2>INVESTMENT PHASING</h2>
+        <p>The project will be implemented in three phased investment stages:</p>
+        
+        <div class="chart-container">
+            <canvas id="timelineChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Socio-Economic Impact -->
+    <div class="page">
+        <h1>SOCIO-ECONOMIC IMPACT</h1>
+        <p>The project will deliver significant benefits to Uganda's economy and society:</p>
+        
+        <div class="chart-container">
+            <canvas id="impactChart"></canvas>
+        </div>
+        
+        <h2>GOVERNMENT BENEFITS</h2>
+        <ul>
+            <li>Direct tax revenues from operations</li>
+            <li>Royalty payments from sand mining activities</li>
+            <li>Foreign exchange earnings from potential exports</li>
+            <li>Reduced agricultural import dependency</li>
+            <li>Technology transfer and skills development</li>
+        </ul>
+    </div>
+
+    <!-- Conclusion -->
+    <div class="page">
+        <h1>CONCLUSION & REQUESTS</h1>
+        <p>This integrated project represents a highly feasible, innovative, and socially beneficial investment proposal that aligns strategically with Uganda's national development priorities.</p>
+        
+        <h2>WE KINDLY REQUEST:</h2>
+        <ol>
+            <li>Principle approval of this project proposal</li>
+            <li>Guidance through the sand mining licensing process</li>
+            <li>Policy support for the agricultural machinery component</li>
+            <li>Meeting with relevant technical teams to discuss details</li>
+        </ol>
+        
+        <br><br>
+        <p class="center">We look forward to building a prosperous partnership with<br>the Republic of Uganda.</p>
+        
+        <div class="footer">
+            ZHANG CHUN FENG | Contact: [Your Email] | [Your Phone Number]
+        </div>
+    </div>
+
+    <script>
+        // Investment Allocation Chart
+        const investmentCtx = document.getElementById('investmentChart').getContext('2d');
+        new Chart(investmentCtx, {
+            type: 'pie',
+            data: {
+                labels: ['Equipment (45%)', 'Licenses & Site (20%)', 'Operations (25%)', 'Contingency (10%)'],
+                datasets: [{
+                    data: [45, 20, 25, 10],
+                    backgroundColor: ['#0033a0', '#fcd116', '#de3030', '#009a44']
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'PHASE 1 INVESTMENT ALLOCATION ($400,000)'
+                    }
+                }
+            }
+        });
+
+        // Impact Chart
+        const impactCtx = document.getElementById('impactChart').getContext('2d');
+        new Chart(impactCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Direct Jobs', 'Indirect Jobs', 'Skills Training', 'Govt Revenue'],
+                datasets: [{
+                    label: 'Projected Impact',
+                    data: [50, 200, 100, 500],
+                    backgroundColor: '#0033a0'
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'ANNUAL SOCIO-ECONOMIC IMPACT'
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: {
+                            display: true,
+                            text: 'Number of People / $ (000)'
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
